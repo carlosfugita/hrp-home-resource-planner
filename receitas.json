@@ -1,0 +1,3148 @@
+[
+  {
+    "nome": "Tapioca com Queijo e Presunto",
+    "categoria": "café da manhã",
+    "tempo_preparo_min": 10,
+    "porcoes_base": 1,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_039",
+        "nome_exibicao": "goma de tapioca (amido de mandioca)",
+        "quantidade": 4,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_014",
+        "nome_exibicao": "queijo mussarela",
+        "quantidade": 30,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_070",
+        "nome_exibicao": "presunto fatiado",
+        "quantidade": 30,
+        "unidade": "g"
+      }
+    ],
+    "modo_preparo": [
+      "Espalhe a goma de tapioca em uma frigideira antiaderente fria, formando um disco fino.",
+      "Leve ao fogo médio sem mexer por cerca de 2 minutos, até a massa ficar firme e branca.",
+      "Disponha o queijo e o presunto sobre metade da tapioca.",
+      "Dobre a tapioca ao meio cobrindo o recheio e pressione levemente.",
+      "Aguarde 1 minuto para o queijo derreter e sirva imediatamente."
+    ]
+  },
+  {
+    "nome": "Vitamina de Banana com Aveia",
+    "categoria": "café da manhã",
+    "tempo_preparo_min": 5,
+    "porcoes_base": 1,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_031",
+        "nome_exibicao": "banana prata",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite integral",
+        "quantidade": 200,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_011",
+        "nome_exibicao": "aveia em flocos",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_042",
+        "nome_exibicao": "mel",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Descasque as bananas e corte em pedaços.",
+      "Coloque todos os ingredientes no liquidificador.",
+      "Bata por 1 minuto até obter uma mistura homogênea.",
+      "Sirva gelado em seguida."
+    ]
+  },
+  {
+    "nome": "Panqueca de Banana",
+    "categoria": "café da manhã",
+    "tempo_preparo_min": 20,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_031",
+        "nome_exibicao": "banana madura",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "ovo",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_011",
+        "nome_exibicao": "aveia em flocos",
+        "quantidade": 4,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_052",
+        "nome_exibicao": "canela em pó",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Amasse as bananas com um garfo até virar um purê.",
+      "Adicione os ovos e a aveia e misture bem até incorporar.",
+      "Tempere com canela e uma pitada de sal.",
+      "Aqueça uma frigideira com manteiga em fogo médio.",
+      "Despeje pequenas porções da massa e cozinhe por 2 minutos de cada lado.",
+      "Sirva com mel ou fruta fresca."
+    ]
+  },
+  {
+    "nome": "Omelete de Queijo e Tomate",
+    "categoria": "café da manhã",
+    "tempo_preparo_min": 10,
+    "porcoes_base": 1,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "ovo",
+        "quantidade": 3,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_014",
+        "nome_exibicao": "queijo mussarela",
+        "quantidade": 40,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_020",
+        "nome_exibicao": "tomate",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "pitada"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_049",
+        "nome_exibicao": "cebolinha picada",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Bata os ovos com sal e cebolinha em uma tigela.",
+      "Corte o tomate em rodelas finas.",
+      "Aqueça a frigideira com manteiga em fogo médio.",
+      "Despeje os ovos batidos e deixe cozinhar sem mexer por 2 minutos.",
+      "Disponha o queijo e o tomate sobre metade da omelete.",
+      "Dobre ao meio e sirva quente."
+    ]
+  },
+  {
+    "nome": "Iogurte com Granola e Morango",
+    "categoria": "café da manhã",
+    "tempo_preparo_min": 5,
+    "porcoes_base": 1,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_019",
+        "nome_exibicao": "iogurte grego",
+        "quantidade": 150,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_036",
+        "nome_exibicao": "morango fresco",
+        "quantidade": 100,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_011",
+        "nome_exibicao": "aveia em flocos",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_042",
+        "nome_exibicao": "mel",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Lave e fatie os morangos.",
+      "Em uma tigela ou copo, coloque o iogurte grego.",
+      "Acrescente a aveia por cima.",
+      "Disponha os morangos e finalize com fio de mel."
+    ]
+  },
+  {
+    "nome": "Mingau de Aveia",
+    "categoria": "café da manhã",
+    "tempo_preparo_min": 10,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_011",
+        "nome_exibicao": "aveia em flocos",
+        "quantidade": 6,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite integral",
+        "quantidade": 400,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_041",
+        "nome_exibicao": "açúcar",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_052",
+        "nome_exibicao": "canela em pó",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_031",
+        "nome_exibicao": "banana prata",
+        "quantidade": 1,
+        "unidade": "unidade"
+      }
+    ],
+    "modo_preparo": [
+      "Coloque o leite em uma panela e leve ao fogo médio.",
+      "Quando começar a ferver, adicione a aveia e mexa constantemente.",
+      "Acrescente o açúcar e a canela e continue mexendo por 5 minutos.",
+      "Desligue o fogo quando atingir a consistência cremosa desejada.",
+      "Sirva em tigelas com rodelas de banana por cima."
+    ]
+  },
+  {
+    "nome": "Pão na Chapa com Requeijão",
+    "categoria": "café da manhã",
+    "tempo_preparo_min": 8,
+    "porcoes_base": 1,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_065",
+        "nome_exibicao": "pão de forma",
+        "quantidade": 2,
+        "unidade": "fatia"
+      },
+      {
+        "ingrediente_id": "ing_069",
+        "nome_exibicao": "requeijão cremoso",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Aqueça uma frigideira em fogo médio.",
+      "Passe manteiga dos dois lados de cada fatia de pão.",
+      "Torre o pão na frigideira por 2 minutos de cada lado até dourar.",
+      "Retire e passe o requeijão cremoso por cima.",
+      "Sirva quente com café ou suco."
+    ]
+  },
+  {
+    "nome": "Bolo de Caneca de Chocolate",
+    "categoria": "café da manhã",
+    "tempo_preparo_min": 8,
+    "porcoes_base": 1,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_037",
+        "nome_exibicao": "farinha de trigo",
+        "quantidade": 4,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_062",
+        "nome_exibicao": "chocolate em pó",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_041",
+        "nome_exibicao": "açúcar",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "ovo",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_040",
+        "nome_exibicao": "fermento em pó",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Em uma caneca grande, misture todos os ingredientes secos.",
+      "Adicione o ovo, o leite e o óleo e misture bem com um garfo.",
+      "Certifique-se de que não há grumos na massa.",
+      "Leve ao micro-ondas por 2 minutos e meio em potência alta.",
+      "Deixe esfriar por 1 minuto antes de consumir."
+    ]
+  },
+  {
+    "nome": "Ovos Mexidos com Cebolinha",
+    "categoria": "café da manhã",
+    "tempo_preparo_min": 8,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "ovo",
+        "quantidade": 4,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_049",
+        "nome_exibicao": "cebolinha picada",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "pitada"
+      }
+    ],
+    "modo_preparo": [
+      "Quebre os ovos em uma tigela e adicione o leite e o sal.",
+      "Bata com um garfo até misturar bem.",
+      "Aqueça uma frigideira com manteiga em fogo baixo.",
+      "Despeje os ovos e mexa delicadamente com uma espátula.",
+      "Retire do fogo quando ainda estiverem cremosos e finalize com cebolinha."
+    ]
+  },
+  {
+    "nome": "Smoothie de Morango com Iogurte",
+    "categoria": "café da manhã",
+    "tempo_preparo_min": 5,
+    "porcoes_base": 1,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_036",
+        "nome_exibicao": "morango congelado",
+        "quantidade": 150,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_019",
+        "nome_exibicao": "iogurte natural",
+        "quantidade": 100,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite",
+        "quantidade": 100,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_042",
+        "nome_exibicao": "mel",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Coloque todos os ingredientes no liquidificador.",
+      "Bata em velocidade alta por 1 minuto.",
+      "Ajuste a consistência com mais leite se necessário.",
+      "Sirva gelado imediatamente."
+    ]
+  },
+  {
+    "nome": "Arroz com Feijão",
+    "categoria": "almoço",
+    "tempo_preparo_min": 60,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_009",
+        "nome_exibicao": "arroz branco",
+        "quantidade": 2,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_008",
+        "nome_exibicao": "feijão carioca",
+        "quantidade": 1,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 3,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_050",
+        "nome_exibicao": "folha de louro",
+        "quantidade": 2,
+        "unidade": "folha"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Deixe o feijão de molho por 4 horas, escorra e cozinhe na pressão por 20 minutos com louro e sal.",
+      "Para o arroz, refogue o alho no óleo até dourar, adicione o arroz e mexa.",
+      "Adicione água quente na proporção de 2 xícaras de água para 1 de arroz e sal.",
+      "Cozinhe tampado em fogo baixo por 15 minutos.",
+      "Para o feijão, refogue cebola e alho, adicione o feijão cozido e ajuste o tempero.",
+      "Sirva o arroz e o feijão juntos."
+    ]
+  },
+  {
+    "nome": "Frango Grelhado com Legumes",
+    "categoria": "almoço",
+    "tempo_preparo_min": 30,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "filé de frango",
+        "quantidade": 400,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite de oliva",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_026",
+        "nome_exibicao": "brócolis",
+        "quantidade": 200,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_024",
+        "nome_exibicao": "cenoura em rodelas",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_044",
+        "nome_exibicao": "pimenta do reino",
+        "quantidade": 1,
+        "unidade": "pitada"
+      }
+    ],
+    "modo_preparo": [
+      "Tempere o frango com sal, pimenta e alho e deixe marinar por 10 minutos.",
+      "Aqueça uma frigideira com azeite em fogo médio-alto.",
+      "Grelhe o frango por 6 minutos de cada lado até dourar completamente.",
+      "Em outra panela, cozinhe os legumes no vapor por 5 minutos.",
+      "Sirva o frango fatiado sobre os legumes."
+    ]
+  },
+  {
+    "nome": "Feijoada",
+    "categoria": "almoço",
+    "tempo_preparo_min": 120,
+    "porcoes_base": 6,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_008",
+        "nome_exibicao": "feijão preto",
+        "quantidade": 500,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_006",
+        "nome_exibicao": "linguiça calabresa",
+        "quantidade": 300,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_007",
+        "nome_exibicao": "bacon em cubos",
+        "quantidade": 150,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 4,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_050",
+        "nome_exibicao": "folha de louro",
+        "quantidade": 3,
+        "unidade": "folha"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Deixe o feijão preto de molho na véspera, escorra e reserve.",
+      "Frite o bacon na panela de pressão sem óleo até dourar e reserve.",
+      "Refogue cebola e alho no óleo da panela até dourar.",
+      "Adicione a linguiça em rodelas e refogue por 5 minutos.",
+      "Acrescente o feijão, o bacon, o louro e cubra com água.",
+      "Cozinhe na pressão por 40 minutos, ajuste o sal e sirva."
+    ]
+  },
+  {
+    "nome": "Macarrão ao Molho de Tomate",
+    "categoria": "almoço",
+    "tempo_preparo_min": 30,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_010",
+        "nome_exibicao": "macarrão espaguete",
+        "quantidade": 400,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_020",
+        "nome_exibicao": "tomate picado",
+        "quantidade": 3,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_056",
+        "nome_exibicao": "extrato de tomate",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 3,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_046",
+        "nome_exibicao": "orégano seco",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Cozinhe o macarrão em água fervente salgada conforme instrução da embalagem.",
+      "Em outra panela, refogue cebola e alho no azeite até dourar.",
+      "Adicione os tomates picados e o extrato, misture bem.",
+      "Cozinhe o molho em fogo baixo por 15 minutos mexendo ocasionalmente.",
+      "Tempere com sal e orégano.",
+      "Escorra o macarrão e misture ao molho quente antes de servir."
+    ]
+  },
+  {
+    "nome": "Moqueca de Peixe",
+    "categoria": "almoço",
+    "tempo_preparo_min": 45,
+    "porcoes_base": 4,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_004",
+        "nome_exibicao": "filé de peixe",
+        "quantidade": 600,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_060",
+        "nome_exibicao": "leite de coco",
+        "quantidade": 200,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_020",
+        "nome_exibicao": "tomate picado",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola em rodelas",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_047",
+        "nome_exibicao": "coentro fresco",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_034",
+        "nome_exibicao": "suco de limão",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_051",
+        "nome_exibicao": "colorau",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Marine o peixe com limão, sal e coentro por 20 minutos.",
+      "Em uma panela, disponha rodelas de cebola e tomate no fundo.",
+      "Coloque os filés de peixe por cima dos legumes.",
+      "Adicione o leite de coco, o colorau e o azeite.",
+      "Tampe e cozinhe em fogo médio por 15 a 20 minutos sem mexer.",
+      "Finalize com coentro fresco e sirva com arroz."
+    ]
+  },
+  {
+    "nome": "Frango ao Molho Pardo (Galinhada)",
+    "categoria": "almoço",
+    "tempo_preparo_min": 60,
+    "porcoes_base": 4,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "coxa de frango",
+        "quantidade": 800,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_009",
+        "nome_exibicao": "arroz",
+        "quantidade": 2,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 3,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_029",
+        "nome_exibicao": "milho verde",
+        "quantidade": 1,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_057",
+        "nome_exibicao": "caldo de frango",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_051",
+        "nome_exibicao": "colorau",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Tempere o frango com sal, alho e colorau e refogue no óleo quente até dourar.",
+      "Adicione a cebola e refogue por mais 3 minutos.",
+      "Acrescente o arroz e misture bem para incorporar os temperos.",
+      "Dissolva o caldo de frango em 4 xícaras de água quente e despeje na panela.",
+      "Adicione o milho verde e ajuste o sal.",
+      "Tampe e cozinhe em fogo baixo por 20 minutos até o arroz absorver o caldo."
+    ]
+  },
+  {
+    "nome": "Escondidinho de Frango com Mandioca",
+    "categoria": "almoço",
+    "tempo_preparo_min": 50,
+    "porcoes_base": 4,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_066",
+        "nome_exibicao": "mandioca cozida",
+        "quantidade": 600,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "frango desfiado",
+        "quantidade": 400,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_018",
+        "nome_exibicao": "creme de leite",
+        "quantidade": 100,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_014",
+        "nome_exibicao": "queijo parmesão",
+        "quantidade": 50,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_056",
+        "nome_exibicao": "extrato de tomate",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Amasse a mandioca cozida com manteiga e creme de leite até virar um purê firme.",
+      "Refogue cebola e alho, adicione o frango desfiado e o extrato de tomate.",
+      "Tempere com sal e pimenta e cozinhe por 5 minutos.",
+      "Em um refratário, espalhe metade do purê, depois o frango e cubra com o restante do purê.",
+      "Polvilhe parmesão ralado e leve ao forno a 200°C por 20 minutos até gratinar."
+    ]
+  },
+  {
+    "nome": "Estrogonofe de Frango",
+    "categoria": "almoço",
+    "tempo_preparo_min": 30,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "filé de frango em cubos",
+        "quantidade": 500,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_018",
+        "nome_exibicao": "creme de leite",
+        "quantidade": 200,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_056",
+        "nome_exibicao": "extrato de tomate",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Tempere o frango com sal e pimenta.",
+      "Refogue a cebola e o alho no óleo quente até dourar.",
+      "Adicione o frango e cozinhe até dourar de todos os lados.",
+      "Acrescente o extrato de tomate e misture bem.",
+      "Reduza o fogo, adicione o creme de leite e mexa delicadamente.",
+      "Cozinhe por 5 minutos sem ferver e sirva com arroz e batata palha."
+    ]
+  },
+  {
+    "nome": "Peixe Assado ao Forno com Batatas",
+    "categoria": "almoço",
+    "tempo_preparo_min": 50,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_004",
+        "nome_exibicao": "filé de peixe",
+        "quantidade": 600,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_023",
+        "nome_exibicao": "batata inglesa",
+        "quantidade": 4,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_034",
+        "nome_exibicao": "suco de limão",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 3,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_048",
+        "nome_exibicao": "salsinha picada",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Preaqueça o forno a 200°C.",
+      "Fatie as batatas em rodelas de 0,5 cm e disponha em assadeira untada.",
+      "Marine o peixe com limão, alho, sal e azeite por 10 minutos.",
+      "Coloque os filés sobre as batatas e regue com azeite.",
+      "Asse por 30 a 35 minutos até as batatas ficarem macias e o peixe dourado.",
+      "Finalize com salsinha fresca e sirva."
+    ]
+  },
+  {
+    "nome": "Carne Moída Refogada com Legumes",
+    "categoria": "almoço",
+    "tempo_preparo_min": 30,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_003",
+        "nome_exibicao": "carne moída",
+        "quantidade": 500,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_024",
+        "nome_exibicao": "cenoura picada",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_029",
+        "nome_exibicao": "milho verde",
+        "quantidade": 1,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_030",
+        "nome_exibicao": "ervilha",
+        "quantidade": 1,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_020",
+        "nome_exibicao": "tomate picado",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Refogue a cebola e o alho no óleo quente.",
+      "Adicione a carne moída e mexa até dourar completamente.",
+      "Acrescente o tomate e a cenoura e misture.",
+      "Adicione o milho e a ervilha e tempere com sal.",
+      "Cozinhe em fogo médio por 10 minutos até os legumes ficarem macios.",
+      "Sirva com arroz e feijão."
+    ]
+  },
+  {
+    "nome": "Sopa de Mandioca com Frango",
+    "categoria": "almoço",
+    "tempo_preparo_min": 45,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_066",
+        "nome_exibicao": "mandioca em pedaços",
+        "quantidade": 500,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "frango cozido desfiado",
+        "quantidade": 300,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_057",
+        "nome_exibicao": "caldo de frango",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_047",
+        "nome_exibicao": "coentro fresco",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Cozinhe a mandioca em água até ficar bem macia e bata no liquidificador com um pouco da água do cozimento.",
+      "Refogue cebola e alho no óleo.",
+      "Adicione o caldo de frango dissolvido em 1 litro de água quente.",
+      "Despeje o creme de mandioca batido e misture.",
+      "Adicione o frango desfiado e cozinhe por 5 minutos.",
+      "Finalize com coentro e ajuste o sal antes de servir."
+    ]
+  },
+  {
+    "nome": "Risoto de Frango com Queijo",
+    "categoria": "almoço",
+    "tempo_preparo_min": 40,
+    "porcoes_base": 4,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_009",
+        "nome_exibicao": "arroz para risoto",
+        "quantidade": 2,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "frango cozido desfiado",
+        "quantidade": 300,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_014",
+        "nome_exibicao": "queijo parmesão ralado",
+        "quantidade": 80,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_057",
+        "nome_exibicao": "caldo de frango",
+        "quantidade": 3,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Dissolva o caldo de frango em 1,5 litros de água quente e mantenha aquecido.",
+      "Refogue a cebola na manteiga até ficar translúcida.",
+      "Adicione o arroz e mexa por 2 minutos para tostar levemente.",
+      "Adicione o caldo quente aos poucos, concha a concha, mexendo constantemente.",
+      "Quando o arroz estiver al dente, incorpore o frango desfiado.",
+      "Finalize com manteiga e parmesão ralado e sirva imediatamente."
+    ]
+  },
+  {
+    "nome": "Picadinho de Carne com Batata",
+    "categoria": "almoço",
+    "tempo_preparo_min": 40,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_003",
+        "nome_exibicao": "carne bovina em cubos",
+        "quantidade": 500,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_023",
+        "nome_exibicao": "batata em cubos",
+        "quantidade": 3,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_020",
+        "nome_exibicao": "tomate picado",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_048",
+        "nome_exibicao": "salsinha picada",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_058",
+        "nome_exibicao": "caldo de carne",
+        "quantidade": 1,
+        "unidade": "unidade"
+      }
+    ],
+    "modo_preparo": [
+      "Tempere a carne com sal e pimenta.",
+      "Frite os cubos de carne no óleo quente até dourar de todos os lados.",
+      "Adicione cebola, alho e tomate e refogue por 3 minutos.",
+      "Dissolva o caldo de carne em 300 ml de água quente e despeje na panela.",
+      "Adicione as batatas em cubos e cozinhe tampado por 20 minutos.",
+      "Finalize com salsinha e sirva com arroz."
+    ]
+  },
+  {
+    "nome": "Lentilha Refogada com Linguiça",
+    "categoria": "almoço",
+    "tempo_preparo_min": 40,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_012",
+        "nome_exibicao": "lentilha",
+        "quantidade": 300,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_006",
+        "nome_exibicao": "linguiça calabresa em rodelas",
+        "quantidade": 200,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_020",
+        "nome_exibicao": "tomate picado",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_045",
+        "nome_exibicao": "cominho em pó",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Cozinhe a lentilha em água por 20 minutos até ficar macia, escorra e reserve.",
+      "Frite a linguiça até dourar e reserve.",
+      "No mesmo óleo, refogue cebola e alho.",
+      "Adicione o tomate e o cominho e misture.",
+      "Acrescente a lentilha cozida e a linguiça e misture bem.",
+      "Ajuste o sal e sirva com arroz branco."
+    ]
+  },
+  {
+    "nome": "Abóbora Recheada com Carne Moída",
+    "categoria": "almoço",
+    "tempo_preparo_min": 60,
+    "porcoes_base": 4,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_068",
+        "nome_exibicao": "abóbora cabotiá pequena",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_003",
+        "nome_exibicao": "carne moída",
+        "quantidade": 400,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_020",
+        "nome_exibicao": "tomate picado",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_014",
+        "nome_exibicao": "queijo parmesão",
+        "quantidade": 50,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Preaqueça o forno a 180°C.",
+      "Corte a tampa da abóbora e retire as sementes.",
+      "Leve a abóbora ao forno por 20 minutos para pré-cozinhar.",
+      "Refogue cebola e alho, adicione a carne moída e o tomate e tempere com sal.",
+      "Recheie a abóbora com a carne refogada e polvilhe parmesão.",
+      "Asse por mais 25 minutos até a abóbora estar macia e o queijo dourado."
+    ]
+  },
+  {
+    "nome": "Camarão Refogado ao Alho e Azeite",
+    "categoria": "almoço",
+    "tempo_preparo_min": 20,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_005",
+        "nome_exibicao": "camarão médio limpo",
+        "quantidade": 400,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho fatiado",
+        "quantidade": 4,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite de oliva",
+        "quantidade": 4,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_034",
+        "nome_exibicao": "suco de limão",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_048",
+        "nome_exibicao": "salsinha picada",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_044",
+        "nome_exibicao": "pimenta do reino",
+        "quantidade": 1,
+        "unidade": "pitada"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Tempere os camarões com sal, pimenta e suco de limão.",
+      "Aqueça o azeite em uma frigideira grande em fogo médio-alto.",
+      "Frite o alho até dourar levemente.",
+      "Adicione os camarões e refogue por 3 a 4 minutos mexendo sempre.",
+      "Finalize com salsinha fresca e sirva imediatamente com arroz."
+    ]
+  },
+  {
+    "nome": "Batata Recheada com Frango",
+    "categoria": "almoço",
+    "tempo_preparo_min": 55,
+    "porcoes_base": 2,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_023",
+        "nome_exibicao": "batata inglesa grande",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "frango desfiado",
+        "quantidade": 200,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_069",
+        "nome_exibicao": "requeijão cremoso",
+        "quantidade": 4,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_014",
+        "nome_exibicao": "queijo parmesão ralado",
+        "quantidade": 30,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_049",
+        "nome_exibicao": "cebolinha picada",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Lave as batatas e pincele com óleo.",
+      "Envolva cada batata em papel alumínio e asse a 200°C por 45 minutos.",
+      "Retire do forno, abra o papel e faça um corte em cruz no centro.",
+      "Misture o frango desfiado com requeijão e cebolinha.",
+      "Recheie cada batata com a mistura de frango.",
+      "Polvilhe parmesão e sirva quente."
+    ]
+  },
+  {
+    "nome": "Macarrão com Frango e Brócolis",
+    "categoria": "almoço",
+    "tempo_preparo_min": 30,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_010",
+        "nome_exibicao": "macarrão penne",
+        "quantidade": 400,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "filé de frango em cubos",
+        "quantidade": 300,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_026",
+        "nome_exibicao": "brócolis em buquês",
+        "quantidade": 200,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 3,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_014",
+        "nome_exibicao": "queijo parmesão ralado",
+        "quantidade": 50,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Cozinhe o macarrão conforme instruções da embalagem.",
+      "Refogue o alho no azeite, adicione o frango temperado e cozinhe até dourar.",
+      "Adicione o brócolis e refogue por 3 minutos até ficar al dente.",
+      "Misture o macarrão escorrido à frigideira com o frango e brócolis.",
+      "Corrija o sal e sirva com parmesão ralado."
+    ]
+  },
+  {
+    "nome": "Frango Xadrez",
+    "categoria": "almoço",
+    "tempo_preparo_min": 25,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "filé de frango em cubos",
+        "quantidade": 500,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_055",
+        "nome_exibicao": "shoyu",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola em cubos",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_039",
+        "nome_exibicao": "amido de milho",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_053",
+        "nome_exibicao": "gengibre ralado",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      }
+    ],
+    "modo_preparo": [
+      "Marine o frango no shoyu, gengibre e alho por 15 minutos.",
+      "Dissolva o amido de milho em 4 colheres de água e reserve.",
+      "Aqueça o óleo em fogo alto e frite o frango até dourar.",
+      "Adicione a cebola em cubos e refogue por 2 minutos.",
+      "Despeje o amido dissolvido sobre o frango e mexa até encorpar o molho.",
+      "Sirva com arroz branco."
+    ]
+  },
+  {
+    "nome": "Sopa de Legumes",
+    "categoria": "jantar",
+    "tempo_preparo_min": 40,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_023",
+        "nome_exibicao": "batata em cubos",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_024",
+        "nome_exibicao": "cenoura em rodelas",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_026",
+        "nome_exibicao": "brócolis",
+        "quantidade": 150,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_057",
+        "nome_exibicao": "caldo de frango",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_048",
+        "nome_exibicao": "salsinha picada",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Refogue cebola e alho no azeite.",
+      "Adicione 1,5 litros de água quente com o caldo de frango dissolvido.",
+      "Coloque a batata e a cenoura e cozinhe em fogo médio por 15 minutos.",
+      "Acrescente o brócolis e cozinhe por mais 5 minutos.",
+      "Ajuste o sal e finalize com salsinha fresca."
+    ]
+  },
+  {
+    "nome": "Ovo Estrelado com Arroz Integral",
+    "categoria": "jantar",
+    "tempo_preparo_min": 20,
+    "porcoes_base": 1,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "ovo",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_009",
+        "nome_exibicao": "arroz integral cozido",
+        "quantidade": 1,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "pitada"
+      },
+      {
+        "ingrediente_id": "ing_044",
+        "nome_exibicao": "pimenta do reino",
+        "quantidade": 1,
+        "unidade": "pitada"
+      }
+    ],
+    "modo_preparo": [
+      "Aqueça o azeite em frigideira antiaderente em fogo médio.",
+      "Quebre os ovos com cuidado na frigideira.",
+      "Tempere com sal e pimenta e cozinhe até a clara firmar.",
+      "Sirva sobre o arroz integral aquecido."
+    ]
+  },
+  {
+    "nome": "Bife Acebolado",
+    "categoria": "jantar",
+    "tempo_preparo_min": 20,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_003",
+        "nome_exibicao": "bife de alcatra",
+        "quantidade": 400,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola em rodelas",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_044",
+        "nome_exibicao": "pimenta do reino",
+        "quantidade": 1,
+        "unidade": "pitada"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho amassado",
+        "quantidade": 2,
+        "unidade": "dente"
+      }
+    ],
+    "modo_preparo": [
+      "Tempere os bifes com sal, pimenta e alho amassado.",
+      "Aqueça o óleo em fogo alto até soltar fumaça.",
+      "Sele os bifes por 2 minutos de cada lado para ficarem ao ponto.",
+      "Retire os bifes e, na mesma frigideira, refogue as cebolas até dourar.",
+      "Sirva os bifes cobertos com as cebolas caramelizadas."
+    ]
+  },
+  {
+    "nome": "Frango Cozido com Batata Doce",
+    "categoria": "jantar",
+    "tempo_preparo_min": 40,
+    "porcoes_base": 3,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "coxa de frango",
+        "quantidade": 600,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_067",
+        "nome_exibicao": "batata doce em cubos",
+        "quantidade": 400,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_053",
+        "nome_exibicao": "gengibre em pó",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Tempere o frango com sal, alho e gengibre.",
+      "Refogue o frango no óleo quente até dourar.",
+      "Adicione a cebola e refogue por 2 minutos.",
+      "Acrescente a batata doce e cubra com água.",
+      "Cozinhe tampado por 20 minutos em fogo médio.",
+      "Ajuste o tempero e sirva."
+    ]
+  },
+  {
+    "nome": "Espinafre Refogado com Alho",
+    "categoria": "jantar",
+    "tempo_preparo_min": 10,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_028",
+        "nome_exibicao": "espinafre fresco",
+        "quantidade": 300,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho fatiado",
+        "quantidade": 3,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "pitada"
+      },
+      {
+        "ingrediente_id": "ing_034",
+        "nome_exibicao": "suco de limão",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Lave bem as folhas de espinafre.",
+      "Aqueça o azeite em uma frigideira grande.",
+      "Refogue o alho fatiado até dourar.",
+      "Adicione o espinafre e mexa rapidamente por 2 minutos.",
+      "Tempere com sal e suco de limão e sirva."
+    ]
+  },
+  {
+    "nome": "Caldo de Feijão",
+    "categoria": "jantar",
+    "tempo_preparo_min": 30,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_008",
+        "nome_exibicao": "feijão cozido com caldo",
+        "quantidade": 3,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_007",
+        "nome_exibicao": "bacon em cubos",
+        "quantidade": 100,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_049",
+        "nome_exibicao": "cebolinha picada",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Frite o bacon até dourar e reserve.",
+      "Refogue cebola e alho no azeite.",
+      "Adicione o feijão cozido com o caldo e mexa.",
+      "Bata metade do feijão no liquidificador e devolva à panela.",
+      "Cozinhe por 10 minutos, adicione o bacon e ajuste o sal.",
+      "Sirva com cebolinha e torradas."
+    ]
+  },
+  {
+    "nome": "Macarrão com Atum",
+    "categoria": "jantar",
+    "tempo_preparo_min": 20,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_010",
+        "nome_exibicao": "macarrão",
+        "quantidade": 200,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_004",
+        "nome_exibicao": "atum em lata",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_020",
+        "nome_exibicao": "tomate picado",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_048",
+        "nome_exibicao": "salsinha picada",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Cozinhe o macarrão em água salgada conforme embalagem.",
+      "Refogue a cebola no azeite até ficar translúcida.",
+      "Adicione o tomate e cozinhe por 3 minutos.",
+      "Escorra o atum e adicione à panela, misturando delicadamente.",
+      "Misture o macarrão escorrido ao molho e finalize com salsinha."
+    ]
+  },
+  {
+    "nome": "Crème de Abóbora",
+    "categoria": "jantar",
+    "tempo_preparo_min": 35,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_068",
+        "nome_exibicao": "abóbora cabotiá",
+        "quantidade": 600,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite",
+        "quantidade": 200,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_021",
+        "nome_exibicao": "cebola picada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_044",
+        "nome_exibicao": "pimenta do reino",
+        "quantidade": 1,
+        "unidade": "pitada"
+      }
+    ],
+    "modo_preparo": [
+      "Cozinhe a abóbora em água até ficar bem macia.",
+      "Refogue cebola e alho na manteiga.",
+      "Bata a abóbora cozida com o leite no liquidificador até ficar homogêneo.",
+      "Misture o creme ao refogado na panela.",
+      "Tempere com sal e pimenta e cozinhe por 5 minutos.",
+      "Sirva quente com croutons ou pão."
+    ]
+  },
+  {
+    "nome": "Tilápia Grelhada com Limão",
+    "categoria": "jantar",
+    "tempo_preparo_min": 20,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_004",
+        "nome_exibicao": "filé de tilápia",
+        "quantidade": 400,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_034",
+        "nome_exibicao": "suco de limão",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_048",
+        "nome_exibicao": "salsinha picada",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Marine os filés no limão, alho e sal por 10 minutos.",
+      "Aqueça uma frigideira com azeite em fogo médio-alto.",
+      "Grelhe os filés por 3 a 4 minutos de cada lado.",
+      "Finalize com salsinha e mais um fio de azeite.",
+      "Sirva com arroz ou salada verde."
+    ]
+  },
+  {
+    "nome": "Frango ao Creme de Espinafre",
+    "categoria": "jantar",
+    "tempo_preparo_min": 35,
+    "porcoes_base": 3,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "filé de frango",
+        "quantidade": 500,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_028",
+        "nome_exibicao": "espinafre fresco",
+        "quantidade": 200,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_018",
+        "nome_exibicao": "creme de leite",
+        "quantidade": 150,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho picado",
+        "quantidade": 2,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_014",
+        "nome_exibicao": "queijo parmesão",
+        "quantidade": 30,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Grelhe os filés de frango temperados com sal e pimenta até cozinhar e reserve.",
+      "Na mesma frigideira, adicione manteiga e refogue o alho.",
+      "Adicione o espinafre e refogue rapidamente por 2 minutos.",
+      "Acrescente o creme de leite e mexa até incorporar.",
+      "Coloque os filés de frango sobre o creme e aqueça por 3 minutos.",
+      "Polvilhe parmesão e sirva."
+    ]
+  },
+  {
+    "nome": "Sanduíche Natural de Frango",
+    "categoria": "lanche",
+    "tempo_preparo_min": 15,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_065",
+        "nome_exibicao": "pão de forma integral",
+        "quantidade": 4,
+        "unidade": "fatia"
+      },
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "frango desfiado",
+        "quantidade": 200,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_025",
+        "nome_exibicao": "folha de alface",
+        "quantidade": 4,
+        "unidade": "folha"
+      },
+      {
+        "ingrediente_id": "ing_020",
+        "nome_exibicao": "tomate em rodelas",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_069",
+        "nome_exibicao": "requeijão cremoso",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_034",
+        "nome_exibicao": "suco de limão",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Misture o frango desfiado com requeijão e limão até ficar cremoso.",
+      "Passe o requeijão extra em uma fatia de pão.",
+      "Distribua a alface e o tomate em rodelas sobre o pão.",
+      "Adicione o frango temperado por cima.",
+      "Feche com a outra fatia de pão e sirva."
+    ]
+  },
+  {
+    "nome": "Pão de Queijo Caseiro",
+    "categoria": "lanche",
+    "tempo_preparo_min": 40,
+    "porcoes_base": 6,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_039",
+        "nome_exibicao": "polvilho azedo",
+        "quantidade": 2,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite",
+        "quantidade": 120,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 4,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "ovo",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_014",
+        "nome_exibicao": "queijo parmesão ralado",
+        "quantidade": 100,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Preaqueça o forno a 180°C.",
+      "Ferva o leite com o óleo e o sal e despeje sobre o polvilho.",
+      "Misture com colher e deixe amornar.",
+      "Acrescente os ovos e o queijo e amasse até obter massa homogênea.",
+      "Modele bolinhas e coloque em assadeira untada.",
+      "Asse por 25 minutos até dourar."
+    ]
+  },
+  {
+    "nome": "Bruschetta de Tomate",
+    "categoria": "lanche",
+    "tempo_preparo_min": 15,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_065",
+        "nome_exibicao": "pão de forma",
+        "quantidade": 4,
+        "unidade": "fatia"
+      },
+      {
+        "ingrediente_id": "ing_020",
+        "nome_exibicao": "tomate picado",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_022",
+        "nome_exibicao": "alho",
+        "quantidade": 1,
+        "unidade": "dente"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_046",
+        "nome_exibicao": "orégano seco",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "pitada"
+      }
+    ],
+    "modo_preparo": [
+      "Torre as fatias de pão no forno ou torradeira.",
+      "Esfregue o dente de alho sobre o pão quente.",
+      "Misture o tomate picado com azeite, sal e orégano.",
+      "Distribua a mistura de tomate sobre os pães.",
+      "Regue com mais um fio de azeite e sirva imediatamente."
+    ]
+  },
+  {
+    "nome": "Wraps de Frango com Alface",
+    "categoria": "lanche",
+    "tempo_preparo_min": 15,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_037",
+        "nome_exibicao": "tortilha de farinha",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "frango grelhado fatiado",
+        "quantidade": 200,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_025",
+        "nome_exibicao": "alface",
+        "quantidade": 4,
+        "unidade": "folha"
+      },
+      {
+        "ingrediente_id": "ing_020",
+        "nome_exibicao": "tomate em rodelas",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_069",
+        "nome_exibicao": "requeijão cremoso",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Aqueça a tortilha em frigideira seca por 30 segundos de cada lado.",
+      "Espalhe o requeijão sobre a tortilha.",
+      "Disponha as folhas de alface, tomate e frango fatiado.",
+      "Enrole firmemente e corte ao meio em diagonal."
+    ]
+  },
+  {
+    "nome": "Mingau de Milho",
+    "categoria": "lanche",
+    "tempo_preparo_min": 20,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_039",
+        "nome_exibicao": "amido de milho",
+        "quantidade": 4,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite integral",
+        "quantidade": 500,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_041",
+        "nome_exibicao": "açúcar",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_052",
+        "nome_exibicao": "canela em pó",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_061",
+        "nome_exibicao": "coco ralado",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Dissolva o amido de milho em um pouco do leite frio.",
+      "Aqueça o restante do leite em uma panela.",
+      "Quando ferver, adicione o amido dissolvido e mexa constantemente.",
+      "Acrescente o açúcar e cozinhe por 5 minutos mexendo até engrossar.",
+      "Sirva em tigelas com canela e coco ralado por cima."
+    ]
+  },
+  {
+    "nome": "Cuscuz Nordestino",
+    "categoria": "lanche",
+    "tempo_preparo_min": 15,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_038",
+        "nome_exibicao": "farinha de milho para cuscuz",
+        "quantidade": 2,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "ovo cozido",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_014",
+        "nome_exibicao": "queijo coalho",
+        "quantidade": 60,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga de garrafa",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Umedeça a farinha de cuscuz com água e sal aos poucos mexendo com os dedos.",
+      "Transfira para cuscuzeira e cozinhe no vapor por 10 minutos.",
+      "Desenforme em prato.",
+      "Sirva com ovos cozidos fatiados, queijo coalho e manteiga de garrafa."
+    ]
+  },
+  {
+    "nome": "Batata Frita Rústica",
+    "categoria": "lanche",
+    "tempo_preparo_min": 35,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_023",
+        "nome_exibicao": "batata inglesa",
+        "quantidade": 4,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_046",
+        "nome_exibicao": "orégano",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_044",
+        "nome_exibicao": "pimenta do reino",
+        "quantidade": 1,
+        "unidade": "pitada"
+      }
+    ],
+    "modo_preparo": [
+      "Preaqueça o forno a 220°C.",
+      "Corte as batatas em cunhas ou palitos grossos com casca.",
+      "Tempere com azeite, sal, orégano e pimenta e misture bem.",
+      "Espalhe em assadeira em uma única camada.",
+      "Asse por 25 a 30 minutos virando na metade do tempo, até ficarem crocantes."
+    ]
+  },
+  {
+    "nome": "Mix de Frutas com Iogurte",
+    "categoria": "lanche",
+    "tempo_preparo_min": 5,
+    "porcoes_base": 1,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_019",
+        "nome_exibicao": "iogurte natural",
+        "quantidade": 150,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_031",
+        "nome_exibicao": "banana fatiada",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_036",
+        "nome_exibicao": "morango",
+        "quantidade": 5,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_042",
+        "nome_exibicao": "mel",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_011",
+        "nome_exibicao": "aveia em flocos",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Fatie a banana e corte os morangos ao meio.",
+      "Disponha o iogurte em uma tigela.",
+      "Adicione as frutas por cima.",
+      "Regue com mel e polvilhe a aveia."
+    ]
+  },
+  {
+    "nome": "Queijo Coalho Grelhado",
+    "categoria": "lanche",
+    "tempo_preparo_min": 10,
+    "porcoes_base": 2,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_014",
+        "nome_exibicao": "queijo coalho",
+        "quantidade": 200,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_046",
+        "nome_exibicao": "orégano seco",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_034",
+        "nome_exibicao": "suco de limão",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Corte o queijo coalho em fatias de 1 cm.",
+      "Aqueça uma frigideira com um fio de óleo.",
+      "Grelhe as fatias por 2 minutos de cada lado até ficarem douradas.",
+      "Polvilhe orégano e regue com limão na hora de servir."
+    ]
+  },
+  {
+    "nome": "Tapioca Recheada com Banana e Mel",
+    "categoria": "lanche",
+    "tempo_preparo_min": 10,
+    "porcoes_base": 1,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_039",
+        "nome_exibicao": "goma de tapioca",
+        "quantidade": 4,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_031",
+        "nome_exibicao": "banana em rodelas",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_042",
+        "nome_exibicao": "mel",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_052",
+        "nome_exibicao": "canela em pó",
+        "quantidade": 1,
+        "unidade": "pitada"
+      }
+    ],
+    "modo_preparo": [
+      "Espalhe a goma na frigideira antiaderente fria e leve ao fogo médio.",
+      "Cozinhe por 2 minutos até firmar.",
+      "Disponha as rodelas de banana sobre metade da tapioca.",
+      "Regue com mel e polvilhe canela.",
+      "Dobre ao meio e sirva quente."
+    ]
+  },
+  {
+    "nome": "Brigadeiro",
+    "categoria": "sobremesa",
+    "tempo_preparo_min": 25,
+    "porcoes_base": 20,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite condensado",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_062",
+        "nome_exibicao": "chocolate em pó",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Em uma panela, misture o leite condensado, chocolate em pó e manteiga.",
+      "Leve ao fogo médio mexendo sem parar com espátula.",
+      "Cozinhe por cerca de 10 minutos até a massa se soltar da panela.",
+      "Despeje em prato untado com manteiga e deixe esfriar completamente.",
+      "Modele bolinhas com as mãos untadas e passe em chocolate granulado."
+    ]
+  },
+  {
+    "nome": "Mousse de Maracujá",
+    "categoria": "sobremesa",
+    "tempo_preparo_min": 20,
+    "porcoes_base": 6,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_018",
+        "nome_exibicao": "creme de leite",
+        "quantidade": 200,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite condensado",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_035",
+        "nome_exibicao": "suco de maracujá concentrado",
+        "quantidade": 100,
+        "unidade": "ml"
+      }
+    ],
+    "modo_preparo": [
+      "Bata o creme de leite na batedeira até dobrar de volume.",
+      "Em um bowl, misture o leite condensado com o suco de maracujá.",
+      "Incorpore o creme batido à mistura com movimentos suaves.",
+      "Distribua em tacinhas e leve à geladeira por 2 horas antes de servir."
+    ]
+  },
+  {
+    "nome": "Bolo de Cenoura com Calda de Chocolate",
+    "categoria": "sobremesa",
+    "tempo_preparo_min": 60,
+    "porcoes_base": 10,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_024",
+        "nome_exibicao": "cenoura",
+        "quantidade": 3,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "ovo",
+        "quantidade": 3,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 200,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_041",
+        "nome_exibicao": "açúcar",
+        "quantidade": 2,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_037",
+        "nome_exibicao": "farinha de trigo",
+        "quantidade": 2,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_040",
+        "nome_exibicao": "fermento em pó",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_062",
+        "nome_exibicao": "chocolate em pó",
+        "quantidade": 4,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Preaqueça o forno a 180°C e unte uma forma.",
+      "Bata no liquidificador as cenouras, os ovos e o óleo até homogeneizar.",
+      "Transfira para um bowl e misture a farinha e o açúcar gradualmente.",
+      "Adicione o fermento e misture delicadamente.",
+      "Asse por 35 a 40 minutos e teste com palito.",
+      "Para a calda, misture chocolate em pó com manteiga e leite e ferva.",
+      "Despeje a calda quente sobre o bolo frio."
+    ]
+  },
+  {
+    "nome": "Pudim de Leite",
+    "categoria": "sobremesa",
+    "tempo_preparo_min": 80,
+    "porcoes_base": 8,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite condensado",
+        "quantidade": 1,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite integral",
+        "quantidade": 400,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "ovo",
+        "quantidade": 3,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_041",
+        "nome_exibicao": "açúcar",
+        "quantidade": 1,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_064",
+        "nome_exibicao": "essência de baunilha",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Derreta o açúcar em fogo médio até virar caramelo dourado e despeje na forma.",
+      "Bata no liquidificador o leite condensado, o leite, os ovos e a baunilha.",
+      "Despeje a mistura na forma caramelada.",
+      "Cubra com papel alumínio e asse em banho-maria a 180°C por 60 minutos.",
+      "Deixe esfriar e leve à geladeira por 4 horas antes de desenformar."
+    ]
+  },
+  {
+    "nome": "Canjica",
+    "categoria": "sobremesa",
+    "tempo_preparo_min": 60,
+    "porcoes_base": 6,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_029",
+        "nome_exibicao": "milho para canjica",
+        "quantidade": 300,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite integral",
+        "quantidade": 500,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_041",
+        "nome_exibicao": "açúcar",
+        "quantidade": 150,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_060",
+        "nome_exibicao": "leite de coco",
+        "quantidade": 200,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_052",
+        "nome_exibicao": "canela em pau",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_061",
+        "nome_exibicao": "coco ralado",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      }
+    ],
+    "modo_preparo": [
+      "Deixe o milho de molho por 8 horas na véspera.",
+      "Cozinhe na pressão por 30 minutos até ficar macio.",
+      "Adicione o leite, o leite de coco, o açúcar e a canela em pau.",
+      "Cozinhe em fogo médio por 20 minutos mexendo sempre.",
+      "Sirva em tigelas com coco ralado e canela em pó."
+    ]
+  },
+  {
+    "nome": "Quindim",
+    "categoria": "sobremesa",
+    "tempo_preparo_min": 60,
+    "porcoes_base": 12,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "gema de ovo",
+        "quantidade": 8,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_041",
+        "nome_exibicao": "açúcar",
+        "quantidade": 200,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_061",
+        "nome_exibicao": "coco ralado fresco",
+        "quantidade": 100,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_017",
+        "nome_exibicao": "manteiga",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_064",
+        "nome_exibicao": "essência de baunilha",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Preaqueça o forno a 160°C.",
+      "Passe as gemas por peneira fina para uma tigela.",
+      "Misture as gemas com açúcar, coco ralado e baunilha.",
+      "Unte forminhas com manteiga e açúcar.",
+      "Despeje a mistura nas forminhas e asse em banho-maria por 35 minutos.",
+      "Deixe esfriar antes de desenformar."
+    ]
+  },
+  {
+    "nome": "Pavê de Chocolate",
+    "categoria": "sobremesa",
+    "tempo_preparo_min": 30,
+    "porcoes_base": 8,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_018",
+        "nome_exibicao": "creme de leite",
+        "quantidade": 400,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_062",
+        "nome_exibicao": "chocolate em pó",
+        "quantidade": 5,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite condensado",
+        "quantidade": 200,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_059",
+        "nome_exibicao": "café forte",
+        "quantidade": 100,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_063",
+        "nome_exibicao": "chocolate granulado",
+        "quantidade": 50,
+        "unidade": "g"
+      }
+    ],
+    "modo_preparo": [
+      "Misture o creme de leite com o chocolate em pó e o leite condensado.",
+      "Leve ao fogo baixo mexendo até encorpar levemente e deixe esfriar.",
+      "Molhe rapidamente os biscoitos no café e faça uma camada no refratário.",
+      "Cubra com metade do creme de chocolate.",
+      "Repita as camadas e finalize com o creme.",
+      "Polvilhe chocolate granulado e leve à geladeira por 4 horas."
+    ]
+  },
+  {
+    "nome": "Arroz Doce",
+    "categoria": "sobremesa",
+    "tempo_preparo_min": 35,
+    "porcoes_base": 6,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_009",
+        "nome_exibicao": "arroz",
+        "quantidade": 1,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_013",
+        "nome_exibicao": "leite integral",
+        "quantidade": 600,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_041",
+        "nome_exibicao": "açúcar",
+        "quantidade": 150,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_052",
+        "nome_exibicao": "canela em pau",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_064",
+        "nome_exibicao": "essência de baunilha",
+        "quantidade": 1,
+        "unidade": "tsp"
+      },
+      {
+        "ingrediente_id": "ing_052",
+        "nome_exibicao": "canela em pó para finalizar",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Cozinhe o arroz com 2 xícaras de água até secar quase toda a água.",
+      "Adicione o leite e a canela em pau e cozinhe em fogo médio.",
+      "Quando começar a ferver, acrescente o açúcar e a baunilha.",
+      "Mexa de vez em quando por 20 minutos até engrossar.",
+      "Sirva morno ou frio com canela em pó polvilhada."
+    ]
+  },
+  {
+    "nome": "Bolo de Banana",
+    "categoria": "sobremesa",
+    "tempo_preparo_min": 55,
+    "porcoes_base": 8,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_031",
+        "nome_exibicao": "banana madura",
+        "quantidade": 4,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_037",
+        "nome_exibicao": "farinha de trigo",
+        "quantidade": 2,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_041",
+        "nome_exibicao": "açúcar",
+        "quantidade": 1,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "ovo",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_016",
+        "nome_exibicao": "óleo vegetal",
+        "quantidade": 150,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_040",
+        "nome_exibicao": "fermento em pó",
+        "quantidade": 1,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_052",
+        "nome_exibicao": "canela em pó",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Preaqueça o forno a 180°C e unte uma forma.",
+      "Amasse as bananas e misture com os ovos e o óleo.",
+      "Adicione o açúcar, a farinha e a canela e misture até incorporar.",
+      "Por último, adicione o fermento e misture levemente.",
+      "Despeje na forma e asse por 35 a 40 minutos.",
+      "Teste com palito antes de retirar do forno."
+    ]
+  },
+  {
+    "nome": "Mousse de Chocolate",
+    "categoria": "sobremesa",
+    "tempo_preparo_min": 20,
+    "porcoes_base": 6,
+    "dificuldade": "médio",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_063",
+        "nome_exibicao": "chocolate meio amargo",
+        "quantidade": 200,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_018",
+        "nome_exibicao": "creme de leite fresco",
+        "quantidade": 200,
+        "unidade": "ml"
+      },
+      {
+        "ingrediente_id": "ing_001",
+        "nome_exibicao": "ovo",
+        "quantidade": 3,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_041",
+        "nome_exibicao": "açúcar",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_064",
+        "nome_exibicao": "essência de baunilha",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Derreta o chocolate em banho-maria e deixe amornar.",
+      "Separe as claras das gemas e bata as claras em neve.",
+      "Bata o creme de leite até chantilly e reserve.",
+      "Misture o chocolate derretido com as gemas e a baunilha.",
+      "Incorpore o chantilly à mistura de chocolate delicadamente.",
+      "Por último, adicione as claras em neve com movimentos suaves.",
+      "Distribua em taças e refrigere por 2 horas antes de servir."
+    ]
+  },
+  {
+    "nome": "Salpicão de Frango",
+    "categoria": "almoço",
+    "tempo_preparo_min": 25,
+    "porcoes_base": 4,
+    "dificuldade": "fácil",
+    "ingredientes": [
+      {
+        "ingrediente_id": "ing_002",
+        "nome_exibicao": "frango cozido desfiado",
+        "quantidade": 400,
+        "unidade": "g"
+      },
+      {
+        "ingrediente_id": "ing_024",
+        "nome_exibicao": "cenoura ralada",
+        "quantidade": 2,
+        "unidade": "unidade"
+      },
+      {
+        "ingrediente_id": "ing_029",
+        "nome_exibicao": "milho verde",
+        "quantidade": 1,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_030",
+        "nome_exibicao": "ervilha",
+        "quantidade": 1,
+        "unidade": "xícara"
+      },
+      {
+        "ingrediente_id": "ing_049",
+        "nome_exibicao": "cebolinha picada",
+        "quantidade": 3,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_015",
+        "nome_exibicao": "azeite",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_034",
+        "nome_exibicao": "suco de limão",
+        "quantidade": 2,
+        "unidade": "tbsp"
+      },
+      {
+        "ingrediente_id": "ing_043",
+        "nome_exibicao": "sal",
+        "quantidade": 1,
+        "unidade": "tsp"
+      }
+    ],
+    "modo_preparo": [
+      "Misture o frango desfiado com a cenoura ralada em um bowl grande.",
+      "Adicione o milho, a ervilha e a cebolinha e misture.",
+      "Tempere com azeite, limão e sal e mexa bem.",
+      "Ajuste o tempero a gosto e leve à geladeira por 15 minutos antes de servir.",
+      "Sirva frio como prato principal ou acompanhamento."
+    ]
+  }
+]

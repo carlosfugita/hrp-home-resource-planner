@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HRP | Home Resource Planner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css" />
+    <style>
+      body {
+        background: radial-gradient(circle at top, #d1fae5 0%, #f0fdf4 45%, #ffffff 100%);
+      }
+    </style>
+  </head>
+  <body class="min-h-screen flex items-center justify-center px-4 py-8">
+    <main class="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-2 gap-8 bg-white/80 shadow-2xl rounded-3xl overflow-hidden border border-green-200">
+      <section class="p-10 bg-emerald-600 text-white flex flex-col justify-between">
+        <div>
+          <h1 class="text-4xl font-extrabold tracking-tight">HRP</h1>
+          <p class="mt-6 text-lg leading-8 text-emerald-100/90">Home Resource Planner ajuda a organizar seu inventário e criar receitas de forma simples e saudável.</p>
+        </div>
+        <div class="mt-10 text-sm text-emerald-100/80">
+          <p class="font-semibold">Controle de ingredientes</p>
+          <p class="mt-3">Acompanhe validade, quantidades e receitas no mesmo lugar.</p>
+        </div>
+      </section>
+
+      <section class="p-8">
+        <div class="mb-8 text-center">
+          <h2 class="text-3xl font-bold text-slate-900">Acesse sua conta</h2>
+          <p class="mt-2 text-slate-600">Use seu e-mail para entrar ou criar sua conta rapidamente.</p>
+        </div>
+
+        <div class="flex gap-2 bg-slate-100 rounded-full p-1 mb-8">
+          <button id="tab-login" class="flex-1 rounded-full py-3 font-semibold text-sm transition-colors bg-white shadow-sm">Entrar</button>
+          <button id="tab-signup" class="flex-1 rounded-full py-3 font-semibold text-sm transition-colors text-slate-600">Criar conta</button>
+        </div>
+
+        <div id="login-panel" class="space-y-6">
+          <div>
+            <label class="block text-sm font-medium text-slate-700">E-mail</label>
+            <input id="login-email" type="email" class="mt-2 w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-emerald-500 focus:ring-emerald-500" placeholder="seu@email.com" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700">Senha</label>
+            <input id="login-password" type="password" class="mt-2 w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-emerald-500 focus:ring-emerald-500" placeholder="••••••••" />
+          </div>
+          <button id="btn-login" class="w-full rounded-2xl bg-emerald-600 text-white py-3 font-semibold shadow-sm hover:bg-emerald-700 transition">Entrar</button>
+          <button id="btn-show-reset" class="text-sm text-emerald-600 hover:underline">Esqueci minha senha</button>
+        </div>
+
+        <div id="signup-panel" class="hidden space-y-6">
+          <div>
+            <label class="block text-sm font-medium text-slate-700">Nome completo</label>
+            <input id="signup-name" type="text" class="mt-2 w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-emerald-500 focus:ring-emerald-500" placeholder="Seu nome" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700">E-mail</label>
+            <input id="signup-email" type="email" class="mt-2 w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-emerald-500 focus:ring-emerald-500" placeholder="seu@email.com" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700">Senha</label>
+            <input id="signup-password" type="password" class="mt-2 w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-emerald-500 focus:ring-emerald-500" placeholder="••••••••" />
+          </div>
+          <button id="btn-signup" class="w-full rounded-2xl bg-emerald-600 text-white py-3 font-semibold shadow-sm hover:bg-emerald-700 transition">Criar conta</button>
+        </div>
+
+        <div id="reset-panel" class="hidden mt-6 rounded-3xl bg-slate-50 p-6 border border-slate-200">
+          <h3 class="text-lg font-semibold text-slate-900">Recuperar senha</h3>
+          <p class="mt-2 text-sm text-slate-600">Informe seu e-mail e enviaremos instruções para redefinir a senha.</p>
+          <div class="mt-4">
+            <label class="block text-sm font-medium text-slate-700">E-mail de recuperação</label>
+            <input id="reset-email" type="email" class="mt-2 w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-emerald-500 focus:ring-emerald-500" placeholder="seu@email.com" />
+          </div>
+          <button id="btn-reset" class="mt-6 w-full rounded-2xl bg-slate-900 text-white py-3 font-semibold shadow-sm hover:bg-slate-800 transition">Enviar link</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script type="module" src="js/auth.js"></script>
+  </body>
+</html>

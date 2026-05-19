@@ -1,0 +1,6 @@
+# Arquivos e pastas ignoradas pelo Git
+node_modules/
+.env
+js/config.js
+.DS_Store
+seed/.env

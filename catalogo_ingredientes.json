@@ -1,0 +1,846 @@
+[
+  {
+    "id": "ing_001",
+    "nome_canonico": "ovo",
+    "categoria_ingrediente": "proteínas",
+    "aliases": [
+      "ovos",
+      "ovo inteiro",
+      "ovo caipira",
+      "ovo de galinha",
+      "ovinho"
+    ]
+  },
+  {
+    "id": "ing_002",
+    "nome_canonico": "frango",
+    "categoria_ingrediente": "proteínas",
+    "aliases": [
+      "filé de frango",
+      "peito de frango",
+      "coxa de frango",
+      "frango desfiado",
+      "frango grelhado",
+      "frango cozido",
+      "frango assado"
+    ]
+  },
+  {
+    "id": "ing_003",
+    "nome_canonico": "carne bovina",
+    "categoria_ingrediente": "proteínas",
+    "aliases": [
+      "carne moída",
+      "patinho",
+      "alcatra",
+      "coxão mole",
+      "acém",
+      "músculo",
+      "bife",
+      "contrafilé",
+      "fraldinha"
+    ]
+  },
+  {
+    "id": "ing_004",
+    "nome_canonico": "peixe",
+    "categoria_ingrediente": "proteínas",
+    "aliases": [
+      "filé de peixe",
+      "tilápia",
+      "merluza",
+      "atum",
+      "sardinha",
+      "salmão",
+      "bacalhau",
+      "pescada"
+    ]
+  },
+  {
+    "id": "ing_005",
+    "nome_canonico": "camarao",
+    "categoria_ingrediente": "proteínas",
+    "aliases": [
+      "camarão",
+      "camarões",
+      "camarão limpo",
+      "camarão descascado",
+      "camarão médio",
+      "camarão grande"
+    ]
+  },
+  {
+    "id": "ing_006",
+    "nome_canonico": "linguica",
+    "categoria_ingrediente": "proteínas",
+    "aliases": [
+      "linguiça",
+      "linguiça calabresa",
+      "linguiça toscana",
+      "linguiça defumada",
+      "linguiça frescal"
+    ]
+  },
+  {
+    "id": "ing_007",
+    "nome_canonico": "bacon",
+    "categoria_ingrediente": "proteínas",
+    "aliases": [
+      "toucinho",
+      "bacon defumado",
+      "bacon em cubos",
+      "bacon fatiado",
+      "pancetta"
+    ]
+  },
+  {
+    "id": "ing_008",
+    "nome_canonico": "feijao",
+    "categoria_ingrediente": "grãos e cereais",
+    "aliases": [
+      "feijão",
+      "feijão carioca",
+      "feijão preto",
+      "feijão branco",
+      "feijão vermelho",
+      "grão de feijão"
+    ]
+  },
+  {
+    "id": "ing_009",
+    "nome_canonico": "arroz",
+    "categoria_ingrediente": "grãos e cereais",
+    "aliases": [
+      "arroz branco",
+      "arroz agulhinha",
+      "arroz integral",
+      "arroz parboilizado",
+      "grão de arroz"
+    ]
+  },
+  {
+    "id": "ing_010",
+    "nome_canonico": "macarrao",
+    "categoria_ingrediente": "grãos e cereais",
+    "aliases": [
+      "macarrão",
+      "macarrão espaguete",
+      "macarrão penne",
+      "macarrão parafuso",
+      "macarrão fusilli",
+      "massa",
+      "espaguete",
+      "penne"
+    ]
+  },
+  {
+    "id": "ing_011",
+    "nome_canonico": "aveia",
+    "categoria_ingrediente": "grãos e cereais",
+    "aliases": [
+      "aveia em flocos",
+      "flocos de aveia",
+      "aveia fina",
+      "aveia grossa",
+      "farinha de aveia"
+    ]
+  },
+  {
+    "id": "ing_012",
+    "nome_canonico": "lentilha",
+    "categoria_ingrediente": "grãos e cereais",
+    "aliases": [
+      "lentilhas",
+      "lentilha vermelha",
+      "lentilha verde",
+      "lentilha beluga"
+    ]
+  },
+  {
+    "id": "ing_013",
+    "nome_canonico": "leite",
+    "categoria_ingrediente": "laticínios",
+    "aliases": [
+      "leite integral",
+      "leite desnatado",
+      "leite semi-desnatado",
+      "leite longa vida",
+      "leite fresco"
+    ]
+  },
+  {
+    "id": "ing_014",
+    "nome_canonico": "queijo",
+    "categoria_ingrediente": "laticínios",
+    "aliases": [
+      "queijo mussarela",
+      "queijo prato",
+      "queijo minas",
+      "queijo coalho",
+      "queijo parmesão",
+      "mussarela",
+      "parmesão"
+    ]
+  },
+  {
+    "id": "ing_015",
+    "nome_canonico": "azeite",
+    "categoria_ingrediente": "óleos e gorduras",
+    "aliases": [
+      "azeite de oliva",
+      "azeite extravirgem",
+      "azeite extra virgem",
+      "azeite clássico"
+    ]
+  },
+  {
+    "id": "ing_016",
+    "nome_canonico": "oleo vegetal",
+    "categoria_ingrediente": "óleos e gorduras",
+    "aliases": [
+      "óleo vegetal",
+      "óleo de soja",
+      "óleo de girassol",
+      "óleo de canola",
+      "óleo de milho"
+    ]
+  },
+  {
+    "id": "ing_017",
+    "nome_canonico": "manteiga",
+    "categoria_ingrediente": "óleos e gorduras",
+    "aliases": [
+      "manteiga sem sal",
+      "manteiga com sal",
+      "manteiga de garrafa",
+      "manteiga clarificada"
+    ]
+  },
+  {
+    "id": "ing_018",
+    "nome_canonico": "creme de leite",
+    "categoria_ingrediente": "laticínios",
+    "aliases": [
+      "creme de leite fresco",
+      "creme de leite lata",
+      "creme de leite caixinha",
+      "nata",
+      "heavy cream"
+    ]
+  },
+  {
+    "id": "ing_019",
+    "nome_canonico": "iogurte",
+    "categoria_ingrediente": "laticínios",
+    "aliases": [
+      "iogurte natural",
+      "iogurte grego",
+      "iogurte desnatado",
+      "iogurte integral"
+    ]
+  },
+  {
+    "id": "ing_020",
+    "nome_canonico": "tomate",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "tomate italiano",
+      "tomate cereja",
+      "tomatinho",
+      "tomate maduro",
+      "tomate picado"
+    ]
+  },
+  {
+    "id": "ing_021",
+    "nome_canonico": "cebola",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "cebola branca",
+      "cebola roxa",
+      "cebola picada",
+      "cebola em rodelas",
+      "cebola média"
+    ]
+  },
+  {
+    "id": "ing_022",
+    "nome_canonico": "alho",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "dente de alho",
+      "alho picado",
+      "alho amassado",
+      "alho em pó",
+      "alho granulado",
+      "alho laminado"
+    ]
+  },
+  {
+    "id": "ing_023",
+    "nome_canonico": "batata",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "batata inglesa",
+      "batata asterix",
+      "batata monalisa",
+      "batata palha",
+      "batata comum",
+      "batata media"
+    ]
+  },
+  {
+    "id": "ing_024",
+    "nome_canonico": "cenoura",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "cenoura ralada",
+      "cenoura em rodelas",
+      "cenoura picada",
+      "cenoura baby",
+      "cenoura média"
+    ]
+  },
+  {
+    "id": "ing_025",
+    "nome_canonico": "alface",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "alface americana",
+      "alface crespa",
+      "alface lisa",
+      "alface romana",
+      "folha de alface"
+    ]
+  },
+  {
+    "id": "ing_026",
+    "nome_canonico": "brocolis",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "brócolis",
+      "brócoli",
+      "brócolis japonês",
+      "brócolis ninja",
+      "grelo de brócolis"
+    ]
+  },
+  {
+    "id": "ing_027",
+    "nome_canonico": "abobrinha",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "abobrinha italiana",
+      "abobrinha verde",
+      "abobrinha ralada",
+      "abobrinha em rodelas",
+      "zucchini"
+    ]
+  },
+  {
+    "id": "ing_028",
+    "nome_canonico": "espinafre",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "espinafre fresco",
+      "folhas de espinafre",
+      "baby espinafre",
+      "espinafre refogado"
+    ]
+  },
+  {
+    "id": "ing_029",
+    "nome_canonico": "milho",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "milho verde",
+      "milho em lata",
+      "milho em espiga",
+      "grão de milho",
+      "milho cozido"
+    ]
+  },
+  {
+    "id": "ing_030",
+    "nome_canonico": "ervilha",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "ervilha fresca",
+      "ervilha em lata",
+      "ervilha congelada",
+      "ervilha torta"
+    ]
+  },
+  {
+    "id": "ing_031",
+    "nome_canonico": "banana",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "banana prata",
+      "banana nanica",
+      "banana da terra",
+      "banana madura",
+      "banana verde"
+    ]
+  },
+  {
+    "id": "ing_032",
+    "nome_canonico": "maca",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "maçã",
+      "maçã verde",
+      "maçã fuji",
+      "maçã gala",
+      "maçã argentina"
+    ]
+  },
+  {
+    "id": "ing_033",
+    "nome_canonico": "abacaxi",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "abacaxi pérola",
+      "abacaxi em pedaços",
+      "abacaxi picado",
+      "ananás"
+    ]
+  },
+  {
+    "id": "ing_034",
+    "nome_canonico": "limao",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "limão",
+      "limão taiti",
+      "limão siciliano",
+      "limão cravo",
+      "suco de limão",
+      "raspas de limão"
+    ]
+  },
+  {
+    "id": "ing_035",
+    "nome_canonico": "laranja",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "laranja pera",
+      "laranja lima",
+      "suco de laranja",
+      "laranja bahia",
+      "raspas de laranja"
+    ]
+  },
+  {
+    "id": "ing_036",
+    "nome_canonico": "morango",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "morangos",
+      "morango fresco",
+      "morango congelado",
+      "morango picado"
+    ]
+  },
+  {
+    "id": "ing_037",
+    "nome_canonico": "farinha de trigo",
+    "categoria_ingrediente": "farinhas e amidos",
+    "aliases": [
+      "farinha de trigo branca",
+      "farinha branca",
+      "farinha de trigo comum",
+      "farinha especial",
+      "farinha tipo 1"
+    ]
+  },
+  {
+    "id": "ing_038",
+    "nome_canonico": "farinha de mandioca",
+    "categoria_ingrediente": "farinhas e amidos",
+    "aliases": [
+      "farinha de mandioca crua",
+      "farofa",
+      "farinha d'água",
+      "farinha seca",
+      "farinha amarela"
+    ]
+  },
+  {
+    "id": "ing_039",
+    "nome_canonico": "amido de milho",
+    "categoria_ingrediente": "farinhas e amidos",
+    "aliases": [
+      "maisena",
+      "maizena",
+      "fécula de milho",
+      "amido",
+      "espessante"
+    ]
+  },
+  {
+    "id": "ing_040",
+    "nome_canonico": "fermento quimico",
+    "categoria_ingrediente": "farinhas e amidos",
+    "aliases": [
+      "fermento em pó",
+      "fermento químico",
+      "baking powder",
+      "pó royal",
+      "fermentante"
+    ]
+  },
+  {
+    "id": "ing_041",
+    "nome_canonico": "acucar",
+    "categoria_ingrediente": "outros",
+    "aliases": [
+      "açúcar",
+      "açúcar cristal",
+      "açúcar refinado",
+      "açúcar demerara",
+      "açúcar mascavo",
+      "açúcar branco"
+    ]
+  },
+  {
+    "id": "ing_042",
+    "nome_canonico": "mel",
+    "categoria_ingrediente": "outros",
+    "aliases": [
+      "mel de abelha",
+      "mel puro",
+      "mel silvestre",
+      "mel de eucalipto"
+    ]
+  },
+  {
+    "id": "ing_043",
+    "nome_canonico": "sal",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "sal refinado",
+      "sal marinho",
+      "sal grosso",
+      "sal rosa",
+      "sal light"
+    ]
+  },
+  {
+    "id": "ing_044",
+    "nome_canonico": "pimenta",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "pimenta do reino",
+      "pimenta preta",
+      "pimenta branca",
+      "pimenta calabresa",
+      "pimenta vermelha",
+      "pimenta moída"
+    ]
+  },
+  {
+    "id": "ing_045",
+    "nome_canonico": "cominho",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "cominho em pó",
+      "cominho moído",
+      "semente de cominho",
+      "cuminho"
+    ]
+  },
+  {
+    "id": "ing_046",
+    "nome_canonico": "oregano",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "orégano",
+      "orégano seco",
+      "folha de orégano",
+      "orégano em pó"
+    ]
+  },
+  {
+    "id": "ing_047",
+    "nome_canonico": "coentro",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "coentro fresco",
+      "folhas de coentro",
+      "coentro picado",
+      "semente de coentro"
+    ]
+  },
+  {
+    "id": "ing_048",
+    "nome_canonico": "salsinha",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "salsa",
+      "salsinha fresca",
+      "salsinha picada",
+      "salsa fresca",
+      "salsa crespa"
+    ]
+  },
+  {
+    "id": "ing_049",
+    "nome_canonico": "cebolinha",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "cebolinha verde",
+      "cebolinha fresca",
+      "cebolinha picada",
+      "ciboulette"
+    ]
+  },
+  {
+    "id": "ing_050",
+    "nome_canonico": "louro",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "folha de louro",
+      "louro seco",
+      "bay leaf",
+      "folha de louro seca"
+    ]
+  },
+  {
+    "id": "ing_051",
+    "nome_canonico": "colorau",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "colorau em pó",
+      "colorífico",
+      "páprica",
+      "urucum em pó",
+      "páprica doce"
+    ]
+  },
+  {
+    "id": "ing_052",
+    "nome_canonico": "canela",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "canela em pó",
+      "canela em pau",
+      "canela moída",
+      "cassia"
+    ]
+  },
+  {
+    "id": "ing_053",
+    "nome_canonico": "gengibre",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "gengibre fresco",
+      "gengibre em pó",
+      "raiz de gengibre",
+      "ginger",
+      "gengibre ralado"
+    ]
+  },
+  {
+    "id": "ing_054",
+    "nome_canonico": "vinagre",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "vinagre de álcool",
+      "vinagre de maçã",
+      "vinagre branco",
+      "vinagre tinto",
+      "vinagre balsâmico"
+    ]
+  },
+  {
+    "id": "ing_055",
+    "nome_canonico": "molho de soja",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "shoyu",
+      "soja sauce",
+      "molho shoyu",
+      "molho oriental",
+      "soja fermentada"
+    ]
+  },
+  {
+    "id": "ing_056",
+    "nome_canonico": "extrato de tomate",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "extrato de tomate concentrado",
+      "pasta de tomate",
+      "molho de tomate concentrado",
+      "purê de tomate"
+    ]
+  },
+  {
+    "id": "ing_057",
+    "nome_canonico": "caldo de frango",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "caldo de galinha",
+      "tablete de caldo de frango",
+      "caldo de frango em cubinho",
+      "fundo de frango",
+      "caldo de galinha em pó"
+    ]
+  },
+  {
+    "id": "ing_058",
+    "nome_canonico": "caldo de carne",
+    "categoria_ingrediente": "temperos e condimentos",
+    "aliases": [
+      "tablete de caldo de carne",
+      "caldo de carne em cubinho",
+      "fundo de carne",
+      "caldo bovino"
+    ]
+  },
+  {
+    "id": "ing_059",
+    "nome_canonico": "cafe",
+    "categoria_ingrediente": "bebidas",
+    "aliases": [
+      "café",
+      "café moído",
+      "café solúvel",
+      "café expresso",
+      "café forte",
+      "pó de café"
+    ]
+  },
+  {
+    "id": "ing_060",
+    "nome_canonico": "leite de coco",
+    "categoria_ingrediente": "laticínios",
+    "aliases": [
+      "leite de coco integral",
+      "leite de coco light",
+      "leite de coco em caixinha",
+      "leite de coco em lata"
+    ]
+  },
+  {
+    "id": "ing_061",
+    "nome_canonico": "coco ralado",
+    "categoria_ingrediente": "outros",
+    "aliases": [
+      "coco ralado seco",
+      "coco ralado fresco",
+      "coco desidratado",
+      "coco em flocos"
+    ]
+  },
+  {
+    "id": "ing_062",
+    "nome_canonico": "chocolate em po",
+    "categoria_ingrediente": "outros",
+    "aliases": [
+      "chocolate em pó",
+      "cacau em pó",
+      "achocolatado",
+      "nescau",
+      "chocolate puro"
+    ]
+  },
+  {
+    "id": "ing_063",
+    "nome_canonico": "chocolate",
+    "categoria_ingrediente": "outros",
+    "aliases": [
+      "chocolate ao leite",
+      "chocolate meio amargo",
+      "chocolate amargo",
+      "barra de chocolate",
+      "chocolate derretido"
+    ]
+  },
+  {
+    "id": "ing_064",
+    "nome_canonico": "baunilha",
+    "categoria_ingrediente": "outros",
+    "aliases": [
+      "essência de baunilha",
+      "extrato de baunilha",
+      "aroma de baunilha",
+      "fava de baunilha"
+    ]
+  },
+  {
+    "id": "ing_065",
+    "nome_canonico": "pao",
+    "categoria_ingrediente": "grãos e cereais",
+    "aliases": [
+      "pão de forma",
+      "pão francês",
+      "pão de leite",
+      "pão de sal",
+      "fatia de pão",
+      "pão de hot dog"
+    ]
+  },
+  {
+    "id": "ing_066",
+    "nome_canonico": "mandioca",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "aipim",
+      "macaxeira",
+      "mandioca cozida",
+      "raiz de mandioca",
+      "mandioca fresca"
+    ]
+  },
+  {
+    "id": "ing_067",
+    "nome_canonico": "batata doce",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "batata-doce",
+      "batata doce roxa",
+      "batata doce laranja",
+      "batata doce branca",
+      "inhame"
+    ]
+  },
+  {
+    "id": "ing_068",
+    "nome_canonico": "abobora",
+    "categoria_ingrediente": "hortifruti",
+    "aliases": [
+      "abóbora",
+      "abóbora cabotiá",
+      "abóbora japonesa",
+      "abóbora comum",
+      "jerimum",
+      "abóbora moranga"
+    ]
+  },
+  {
+    "id": "ing_069",
+    "nome_canonico": "requeijao",
+    "categoria_ingrediente": "laticínios",
+    "aliases": [
+      "requeijão",
+      "requeijão cremoso",
+      "requeijão catupiry",
+      "cream cheese",
+      "catupiry"
+    ]
+  },
+  {
+    "id": "ing_070",
+    "nome_canonico": "presunto",
+    "categoria_ingrediente": "proteínas",
+    "aliases": [
+      "presunto fatiado",
+      "presunto cozido",
+      "blanquet de peru",
+      "peito de peru",
+      "mortadela"
+    ]
+  }
+]

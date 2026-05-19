@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HRP | Painel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css" />
+    <style>
+      body { min-height: 100vh; background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 100%); }
+    </style>
+  </head>
+  <body class="min-h-screen text-slate-900">
+
+    <!-- Tela de loading — visível enquanto verifica sessão -->
+    <div id="loading-screen" class="fixed inset-0 z-50 flex items-center justify-center bg-white">
+      <div class="text-center">
+        <div class="animate-spin rounded-full h-16 w-16 border-t-4 border-emerald-600 border-gray-200 mb-4 mx-auto"></div>
+        <p class="text-slate-700 text-lg font-medium">Verificando sessão...</p>
+      </div>
+    </div>
+
+    <!-- Conteúdo do app — oculto até sessão confirmada -->
+    <div id="app-container" class="min-h-screen flex hidden">
+
+      <!-- Menu lateral -->
+      <aside class="w-72 bg-emerald-700 text-white px-6 py-8 flex flex-col justify-between">
+        <div>
+          <div class="mb-10">
+            <p class="text-sm uppercase tracking-[0.3em] text-emerald-200">HRP</p>
+            <h1 class="mt-3 text-3xl font-extrabold">Home Resource Planner</h1>
+          </div>
+          <nav class="space-y-3" aria-label="Menu principal">
+            <button data-aba="inventario" class="menu-btn w-full text-left rounded-2xl px-4 py-3 hover:bg-emerald-600 transition">
+              📦 Inventário
+            </button>
+            <button data-aba="receitas" class="menu-btn w-full text-left rounded-2xl px-4 py-3 hover:bg-emerald-600 transition">
+              🍽️ Receitas
+            </button>
+            <button data-aba="historico" class="menu-btn w-full text-left rounded-2xl px-4 py-3 hover:bg-emerald-600 transition">
+              📋 Histórico
+            </button>
+          </nav>
+        </div>
+        <div class="text-sm text-emerald-200">
+          <p>Gerencie sua despensa e planeje refeições.</p>
+        </div>
+      </aside>
+
+      <!-- Área principal -->
+      <div class="flex-1 flex flex-col p-8">
+        <header class="flex items-center justify-between mb-10">
+          <div>
+            <p class="text-sm text-slate-500">Bem-vindo de volta,</p>
+            <h2 id="user-name" class="text-2xl font-bold text-slate-900">Usuário</h2>
+          </div>
+          <button id="btn-logout" class="rounded-2xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 shadow-sm hover:bg-slate-50 transition">
+            Sair
+          </button>
+        </header>
+
+        <section id="main-content" class="space-y-6 flex-1"></section>
+      </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script type="module">
+      import { supabase } from './js/supabase.js';
+      import { signOut }  from './js/auth.js';
+      import { showToast } from './js/utils.js';
+
+      // ─── Elementos ───────────────────────────────────────────────────────────
+      const appContainer  = document.getElementById('app-container');
+      const loadingScreen = document.getElementById('loading-screen');
+      const mainContent   = document.getElementById('main-content');
+      const userNameEl    = document.getElementById('user-name');
+      const btnLogout     = document.getElementById('btn-logout');
+      const menuBtns      = Array.from(document.querySelectorAll('.menu-btn'));
+
+      // ─── Helpers ─────────────────────────────────────────────────────────────
+      function mostrarApp() {
+        loadingScreen.classList.add('hidden');
+        appContainer.classList.remove('hidden');
+      }
+
+      function mostrarLoading() {
+        loadingScreen.classList.remove('hidden');
+        appContainer.classList.add('hidden');
+      }
+
+      // Flag para evitar redirecionamentos duplos
+      let redirecionando = false;
+      function irPara(url) {
+        if (redirecionando) return;
+        redirecionando = true;
+        window.location.replace(url);
+      }
+
+      // ─── Módulos dinâmicos (carregados só quando necessário) ─────────────────
+      let modInventario = null;
+      let modReceitas   = null;
+
+      async function carregarModulo(slug) {
+        if (slug === 'inventario') {
+          if (!modInventario) modInventario = await import('./js/inventario.js');
+          return modInventario;
+        }
+        if (slug === 'receitas') {
+          if (!modReceitas) modReceitas = await import('./js/receitas.js');
+          return modReceitas;
+        }
+        return null;
+      }
+
+      // ─── Navegação por abas ───────────────────────────────────────────────────
+      async function ativarAba(slug) {
+        menuBtns.forEach((btn) => {
+          const ativo = btn.dataset.aba === slug;
+          btn.classList.toggle('bg-emerald-600', ativo);
+          btn.classList.toggle('font-semibold',  ativo);
+        });
+        sessionStorage.setItem('hrp_aba_ativa', slug);
+        mainContent.innerHTML = '';
+
+        if (slug === 'inventario') {
+        if (!modInventario) modInventario = await import('./js/inventario.js');
+        modInventario.renderInventario(mainContent);
+        } else if (slug === 'receitas') {
+          if (!modReceitas) modReceitas = await import('./js/receitas.js');
+          modReceitas.renderReceitas(mainContent);
+
+        } else if (slug === 'historico') {
+          mainContent.innerHTML = `
+
+          <div class="rounded-3xl bg-white p-8 shadow-sm border border-slate-200">
+            <h3 class="text-xl font-semibold mb-4">Histórico</h3>
+            <p class="text-slate-600">Em breve você poderá ver as últimas ações realizadas.</p>
+            </div>`;
+        }
+      }
+
+      menuBtns.forEach((btn) =>
+        btn.addEventListener('click', () => ativarAba(btn.dataset.aba))
+      );
+
+      // ─── Logout ───────────────────────────────────────────────────────────────
+      btnLogout.addEventListener('click', async () => {
+        await signOut();
+        irPara('index.html');
+      });
+
+      // ─── Verificação de sessão — ponto único, sem onAuthStateChange ───────────
+      // Motivo: onAuthStateChange dispara INITIAL_SESSION com session=null
+      // antes de carregar o token, causando redirecionamento indevido (loop).
+      // A solução é usar getSession() com await — síncrono e confiável.
+      (async () => {
+        mostrarLoading();
+
+        const { data, error } = await supabase.auth.getSession();
+
+        if (error || !data?.session) {
+          // Sem sessão válida → volta para o login
+          irPara('index.html');
+          return;
+        }
+
+        // Sessão confirmada → iniciar o app
+        const user = data.session.user;
+        userNameEl.textContent =
+          user.user_metadata?.name || user.email || 'Usuário';
+
+        mostrarApp();
+
+        const abaInicial = sessionStorage.getItem('hrp_aba_ativa') || 'inventario';
+        await ativarAba(abaInicial);
+
+        // Só agora registramos o listener de logout — sessão já confirmada,
+        // não há risco de ele disparar com session=null no carregamento
+        supabase.auth.onAuthStateChange((event) => {
+          if (event === 'SIGNED_OUT') irPara('index.html');
+        });
+      })();
+    </script>
+  </body>
+</html>
